@@ -1,0 +1,11 @@
+HTTP/1.1 200 OK
+Pragma: no-cache
+Cache-Control: no-store
+Expires: -1
+Content-Language: zh-CN
+ZK-SID: 8176
+Content-Type: text/plain;charset=utf-8
+Content-Length: 36
+Connection: close
+
+{"rs":[["rm",["rEdW5i1"]]],"rid":62}

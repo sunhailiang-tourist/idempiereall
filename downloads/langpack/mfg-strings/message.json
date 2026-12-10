@@ -1,0 +1,27 @@
+{"id" : 53011, "n" : "Create", "d" : "Indicates that a supply order should be created to satisfy a negative projected on hand. This message is created if the flag 'Create Plan' is No."}
+{"id" : 53012, "n" : "De-Expedite", "d" : "Indicates that a schedule supply order is due before it is needed and should be delayed, or demand rescheduled to an earlier date."}
+{"id" : 53013, "n" : "Expedite", "d" : "Indicates that a scheduled supply order is due after is needed and should be rescheduled to an earlier date, or demand rescheduled to a later date."}
+{"id" : 53014, "n" : "Cancel", "d" : "Indicate that a scheduled supply order is no longer needed and should be deleted."}
+{"id" : 53015, "n" : "Release Due For", "d" : "Indicates that a supply order should be released. if it is a draft order , it must also be approved."}
+{"id" : 53016, "n" : "Release Past Due For", "d" : "Indicates that a supply order was not released when it was due, and should be either released or expedited now, or the demand rescheduled for a later date.\t"}
+{"id" : 53017, "n" : "Quantity  Less than Minimum", "d" : "Indicates that a supply order was created for a quantity less than the minimum quantity set in Product Planning Data"}
+{"id" : 53018, "n" : "Quantity  Less than Maximum", "d" : "Indicates that a supply order was created for a quantity for a quantity greater than than maximum quantity set in the Product Planning Data"}
+{"id" : 53019, "n" : "Time Fence Conflict", "d" : "Indicates that there is an unsatisfied material requirement inside the planning time fence for this product. You should either manually schedule and expedite orders to fill this demand or delay fulfillment of the requirement that created the demand."}
+{"id" : 53020, "n" : "Past Due", "d" : "Indicates that a schedule supply order receipt is past due."}
+{"id" : 53021, "n" : "No Data Planning", "d" : "indicates that there is no data planning for this product"}
+{"id" : 53022, "n" : "Beginning Available Less Than Zero", "d" : "Indicates that the quantity on hand is less that safety stock"}
+{"id" : 53031, "n" : "MRP Info", "d" : ""}
+{"id" : 53033, "n" : "CRP Info", "d" : ""}
+{"id" : 53035, "n" : "Do not exist Transit Warehouse to this Organization", "d" : "Do not exist Transit Warehouse to this Organization"}
+{"id" : 53036, "n" : "Org target is not  linked to BPartner", "d" : "Org target is not linked to BPartner"}
+{"id" : 53039, "n" : "Do not exist default Locator for this Warehouse", "d" : "Do not exist default Locator for this Warehouse"}
+{"id" : 53040, "n" : "Do not exist Shipper for Create Distribution Order", "d" : "Do not exist Shipper for Create Distribution Order"}
+{"id" : 53051, "n" : "Shipment Due", "d" : "Indicates that a shipment for a Order Distribution is due.You should be taken at the source warehouse to ensure that the order is received on time."}
+{"id" : 53052, "n" : "Shipment Past Due", "d" : "Indicates that a shipment for a Order Distribution is past due. You should either delay the orders created the requirement for the product or expedite them when the product does arrive."}
+{"id" : 53053, "n" : "No source of supply", "d" : "Indicates that the Product Planning Data for this product does not specify a valid network distribution."}
+{"id" : 53054, "n" : "Beginning Quantity Less Than Zero", "d" : "Indicates that the quantity on hand is negative."}
+{"id" : 53055, "n" : "Past Due Demand", "d" : "Indicates that a demand order is past due."}
+{"id" : 53079, "n" : "Unknown MRP Error", "d" : "Indicates that there was an unclassified error during MRP process"}
+{"id" : 53080, "n" : "Cannot Create Document", "d" : "Indicates that there was an error during document creation"}
+{"id" : 53084, "n" : "Not exists a Business Partner linked for Organization", "d" : ""}
+{"id" : 53085, "n" : "Print Movements", "d" : ""}

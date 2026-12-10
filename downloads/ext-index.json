@@ -1,0 +1,72 @@
+{
+  "generatedAt": "2026-09-09T10:31:50.704180Z",
+  "extensions": [
+    {
+      "id": "org.idempiere.webservice.library",
+      "name": "iDempiere Web Service Library",
+      "description": "Apache CXF runtime shared by the web service extensions. Spring stays in iDempiere core and is imported from there. Install it before any extension that declares it as a dependency.",
+      "categories": [
+        "Library"
+      ],
+      "tags": [
+        "cxf",
+        "soap",
+        "library"
+      ],
+      "entityType": null,
+      "versions": [
+        {
+          "version": "14.0.0",
+          "metadataUrl": "https://github.com/idempiere/idempiere-extension-repository/blob/main/extensions/org.idempiere.webservice.library/14.0.0/metadata.json"
+        }
+      ],
+      "infoUrl": "https://github.com/idempiere/idempiere-extension-repository/blob/main/extensions/org.idempiere.webservice.library/info.md"
+    },
+    {
+      "id": "org.idempiere.webservices",
+      "name": "iDempiere SOAP Web Services",
+      "description": "SOAP/XML Web Services (ADInterface) for iDempiere including CRUD, process execution, and workflow integration.",
+      "categories": [
+        "API",
+        "Integration"
+      ],
+      "tags": [
+        "soap",
+        "webservices",
+        "xml",
+        "adinterface"
+      ],
+      "entityType": "EXT",
+      "versions": [
+        {
+          "version": "14.0.0",
+          "metadataUrl": "https://github.com/idempiere/idempiere-extension-repository/blob/main/extensions/org.idempiere.webservices/14.0.0/metadata.json"
+        }
+      ],
+      "infoUrl": "https://github.com/idempiere/idempiere-extension-repository/blob/main/extensions/org.idempiere.webservices/info.md"
+    },
+    {
+      "id": "com.trekglobal.idempiere.rest.api",
+      "name": "iDempiere REST API",
+      "description": "Comprehensive REST API for iDempiere covering models, processes, windows, and workflows with JWT authentication.",
+      "categories": [
+        "API",
+        "Integration"
+      ],
+      "tags": [
+        "rest",
+        "api",
+        "jwt",
+        "json"
+      ],
+      "entityType": "IR",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "metadataUrl": "https://github.com/idempiere/idempiere-extension-repository/blob/main/extensions/com.trekglobal.idempiere.rest.api/1.0.0/metadata.json"
+        }
+      ],
+      "infoUrl": "https://github.com/idempiere/idempiere-extension-repository/blob/main/extensions/com.trekglobal.idempiere.rest.api/info.md"
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{"id" : 53015, "n" : "Manufacturing Resource", "d" : ""}
+{"id" : 53016, "n" : "Product", "d" : ""}
+{"id" : 53017, "n" : "Tools", "d" : ""}
+{"id" : 53019, "n" : "Manufacturing Workflows Translation", "d" : ""}
+{"id" : 53020, "n" : "Access", "d" : ""}
+{"id" : 53021, "n" : "Block", "d" : ""}
+{"id" : 53022, "n" : "Parameter", "d" : ""}
+{"id" : 53023, "n" : "Node Translation", "d" : ""}
+{"id" : 53024, "n" : "Condition", "d" : ""}
+{"id" : 53025, "n" : "Activity", "d" : "Introduce the Name to identify the operations from the manufacturing routing. If desired give a Description for activity."}
+{"id" : 53026, "n" : "Transition", "d" : "Workflow Node Transition"}
+{"id" : 53027, "n" : "Manufacturing Workflows", "d" : "Workflows used by manufacture a product"}
+{"id" : 53028, "n" : "Parent Product", "d" : "Define the Parent Product to this BOM & Formula"}
+{"id" : 53029, "n" : "Components of the BOM & Formula", "d" : "Components of the BOM & Formula"}
+{"id" : 53030, "n" : "Data Planning", "d" : ""}
+{"id" : 53034, "n" : "Transaction", "d" : ""}
+{"id" : 53035, "n" : "Notice", "d" : "System Notice"}
+{"id" : 53036, "n" : "Order Activity", "d" : "Introduce the Name to identify the operations from the manufacturing routing. If desired give a Description for activity."}
+{"id" : 53037, "n" : "Transition Next", "d" : "Workflow Node Transition"}
+{"id" : 53038, "n" : "Cost", "d" : "In the Cost Tab we have a record for each Cost Element defined in the Product to be produced"}
+{"id" : 53039, "n" : "Components of the Manufacturing Order ", "d" : "Components of the Manufacturing Order "}
+{"id" : 53040, "n" : "Order Parent Product", "d" : "Order Parent Product used in the Manufacturing Order"}
+{"id" : 53041, "n" : "Workflow", "d" : "Workflows used by the manufacturing orders"}
+{"id" : 53042, "n" : "Node Product", "d" : ""}
+{"id" : 53043, "n" : "Node Asset", "d" : ""}
+{"id" : 53044, "n" : "Product", "d" : "Define Product"}
+{"id" : 53045, "n" : "Replenish", "d" : "Define Replenishment"}
+{"id" : 53046, "n" : "Purchasing", "d" : "Purchasing"}
+{"id" : 53047, "n" : "Business Partner", "d" : "Business Partner specific Information of a Product"}
+{"id" : 53048, "n" : "Translation", "d" : ""}
+{"id" : 53049, "n" : "Activity Control", "d" : ""}
+{"id" : 53050, "n" : "Distribution Order Line", "d" : "Distribution Order Line"}
+{"id" : 53051, "n" : "Quality Specifications", "d" : ""}
+{"id" : 53052, "n" : "Quality Specifications Line", "d" : ""}
+{"id" : 53053, "n" : "Collector Cost", "d" : ""}
+{"id" : 53054, "n" : "Manufacturing Order", "d" : "Manufacturing Order"}
+{"id" : 53055, "n" : "Distribution Order", "d" : "Distribution Order allow create Order inter warehouse to supply a demand "}
+{"id" : 53071, "n" : "Distribution Network", "d" : "Distribution Network define the supply relationships"}
+{"id" : 53072, "n" : "Network Line", "d" : ""}
+{"id" : 53179, "n" : "BOM & Formula", "d" : "BOM & Formula"}
+{"id" : 53180, "n" : "Records", "d" : ""}
+{"id" : 53192, "n" : "Attributes", "d" : ""}
+{"id" : 53213, "n" : "Workflow Translation", "d" : ""}
+{"id" : 53214, "n" : "Order Activity Translation", "d" : ""}
+{"id" : 53215, "n" : "Parent Product Translation", "d" : ""}
+{"id" : 53216, "n" : "Components Translation", "d" : "BOM & Formula Line Translation"}
+{"id" : 53217, "n" : "Orden BOM Translation", "d" : "Translation"}
+{"id" : 53218, "n" : "Order Components Translation", "d" : ""}
+{"id" : 53237, "n" : "Notice", "d" : "MRP Notice"}
+{"id" : 53286, "n" : "BOM", "d" : "Bill of Material product lines"}
+{"id" : 53287, "n" : "Components", "d" : "Components"}
+{"id" : 53307, "n" : "Import Product Planning", "d" : ""}
+{"id" : 53335, "n" : "Import Inventory Move", "d" : ""}
+{"id" : 1000000, "n" : "MRP Details", "d" : ""}
+{"id" : 1000001, "n" : "Attributes", "d" : ""}
+{"id" : 1000002, "n" : "Batch Charges", "d" : ""}
+{"id" : 1000003, "n" : "Batch Charges", "d" : ""}
+{"id" : 1000004, "n" : "Tasks", "d" : ""}

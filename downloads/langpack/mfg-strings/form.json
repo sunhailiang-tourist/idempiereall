@@ -1,0 +1,9 @@
+{"id" : 53001, "n" : "BOM & Formula Info", "d" : "Shows in two different panels the parent-component relationship for the product entered in the Product field."}
+{"id" : 53002, "n" : "Product Configuration BOM", "d" : "This form let create a product configure with multy level using options and variants"}
+{"id" : 53003, "n" : "MRP Info", "d" : "Show the detail of MRP calculation"}
+{"id" : 53004, "n" : "Planned Order Approval ", "d" : "A planned manufacturing order is a manufacturing order suggested by the MRP process and contains its quantity and its release and promise dates."}
+{"id" : 53005, "n" : "CRP Info", "d" : "It shows graphically of the required and available time for each manufacturing resource."}
+{"id" : 53006, "n" : "Resource Load View", "d" : "It shows graphically of the required and available time for each manufacturing resource."}
+{"id" : 53007, "n" : "Order Receipt & Issue", "d" : "Order Receipt & Issue"}
+{"id" : 53008, "n" : "Generate Movement Manual", "d" : "Generate Movement to a Order Distribution"}
+{"id" : 53012, "n" : "Material Receipt Distribution Order", "d" : "Material Receipt Distribution Order"}

@@ -1,0 +1,59 @@
+{"id" : 53232, "n" : "Maintenance Order", "d" : ""}
+{"id" : 53235, "n" : "Manufacturing Order", "d" : ""}
+{"id" : 53239, "n" : "Quality Order", "d" : ""}
+{"id" : 53241, "n" : "Distribution Order", "d" : ""}
+{"id" : 53242, "n" : "Product Configure", "d" : ""}
+{"id" : 53244, "n" : "Production Line", "d" : "Production Line"}
+{"id" : 53245, "n" : "Plant", "d" : ""}
+{"id" : 53246, "n" : "Work Center", "d" : ""}
+{"id" : 53247, "n" : "Work Station", "d" : ""}
+{"id" : 53251, "n" : "Batch Flow ", "d" : "The diferent Continuos Flow is that two or more products are manufactured in the same facility (long setup times the run time is hours or several days.)"}
+{"id" : 53252, "n" : "Continuous Flow", "d" : "Continuous flow usually referes to the production or processing of fluids waster powders basic metals  etc."}
+{"id" : 53253, "n" : "Dedicate Repetititive Flow", "d" : "Excess capacity may exist and either the production rate is adjusted to match the demand rate or the line is periodically idle."}
+{"id" : 53254, "n" : "Job Shop", "d" : "A Job Shop is characterized by the organitation of similar equipmnnet by function. As Job flow from Work Center to Work Center or Departament to Departament and the diferent type of operation is performance in each center or departament"}
+{"id" : 53255, "n" : "Mixed Repetitive Flow", "d" : "Are also used to manufacture two or more However the chanover time between model is minimal (frequenctly zero) and different models are intermixed on the same line"}
+{"id" : 53256, "n" : "Plant", "d" : "Plant"}
+{"id" : 53257, "n" : "By-Product", "d" : ""}
+{"id" : 53258, "n" : "Component", "d" : ""}
+{"id" : 53259, "n" : "Phantom", "d" : ""}
+{"id" : 53260, "n" : "Packing", "d" : ""}
+{"id" : 53261, "n" : "Planning", "d" : ""}
+{"id" : 53262, "n" : "Tools", "d" : ""}
+{"id" : 53263, "n" : "Option", "d" : ""}
+{"id" : 53264, "n" : "Variant", "d" : ""}
+{"id" : 53265, "n" : "Issue", "d" : "Components issue manuality"}
+{"id" : 53266, "n" : "Backflush", "d" : "Components issue in Backflush"}
+{"id" : 53267, "n" : "Add", "d" : ""}
+{"id" : 53268, "n" : "Deactivate", "d" : ""}
+{"id" : 53269, "n" : "Expire", "d" : ""}
+{"id" : 53270, "n" : "Replace", "d" : ""}
+{"id" : 53271, "n" : "Replace & Expire", "d" : ""}
+{"id" : 53272, "n" : "Fixed Order Quantity", "d" : ""}
+{"id" : 53273, "n" : "Lot-for-Lot", "d" : ""}
+{"id" : 53274, "n" : "Period Order Quantity", "d" : ""}
+{"id" : 53275, "n" : "Forecast", "d" : ""}
+{"id" : 53276, "n" : "Manufacturing Order", "d" : ""}
+{"id" : 53277, "n" : "Purchase Order", "d" : ""}
+{"id" : 53278, "n" : "Material Requisition", "d" : ""}
+{"id" : 53279, "n" : "Sales Order", "d" : ""}
+{"id" : 53280, "n" : "Demand", "d" : ""}
+{"id" : 53281, "n" : "Supply", "d" : ""}
+{"id" : 53287, "n" : "Distribution Order", "d" : ""}
+{"id" : 53435, "n" : "Distribution Order", "d" : ""}
+{"id" : 53442, "n" : "Material Receipt", "d" : ""}
+{"id" : 53443, "n" : "Component Issue", "d" : ""}
+{"id" : 53444, "n" : "Usege Variance", "d" : ""}
+{"id" : 53445, "n" : "Method Change Variance", "d" : ""}
+{"id" : 53446, "n" : "Rate Variance", "d" : ""}
+{"id" : 53447, "n" : "Mix Variance", "d" : ""}
+{"id" : 53448, "n" : "Activity Control", "d" : ""}
+{"id" : 53449, "n" : "Floor Stock", "d" : "Components issue in Floor Stock"}
+{"id" : 53450, "n" : "Make-To-Kit", "d" : "Create a Manufacturing Order, Receipt the finish product and issue the Components automaticaly "}
+{"id" : 53453, "n" : "Manufacturing Cost Collector", "d" : ""}
+{"id" : 53481, "n" : "Co-Product", "d" : ""}
+{"id" : 53561, "n" : "Safety Stock", "d" : ""}
+{"id" : 1000000, "n" : "Batch Size", "d" : ""}
+{"id" : 1000001, "n" : "Fixed Amount", "d" : ""}
+{"id" : 1000002, "n" : "Suspended", "d" : ""}
+{"id" : 1000003, "n" : "Activated", "d" : ""}
+{"id" : 1000004, "n" : "Canceled", "d" : ""}

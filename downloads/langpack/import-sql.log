@@ -1,0 +1,20 @@
+=== verification ===
+    k    | count 
+---------+-------
+ element |  5594
+ menu    |    48
+ window  |   331
+ message |  1673
+ field   |   149
+(5 rows)
+
+ ad_element_id |    name    
+---------------+------------
+          1990 | Web 参数 2
+(1 row)
+
+   name   
+----------
+ 总体规则
+(1 row)
+

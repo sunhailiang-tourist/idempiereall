@@ -1,0 +1,16 @@
+{"id" : 53223, "n" : "S_Resource MFG Type", "d" : "Manufacturing Resource Type"}
+{"id" : 53224, "n" : "PP_Process Type", "d" : "Process Type"}
+{"id" : 53225, "n" : "PP_ComponentType", "d" : ""}
+{"id" : 53226, "n" : "PP_Product_BOM IssueMethod", "d" : "Issue Method"}
+{"id" : 53227, "n" : "PP_Product_BOM Component Change", "d" : "Component Change"}
+{"id" : 53228, "n" : "PP_Product_Planning Order Policy", "d" : ""}
+{"id" : 53230, "n" : "_MRP Type", "d" : "MRP type can be a Demand or Supply"}
+{"id" : 53232, "n" : "PP_Order_Node", "d" : ""}
+{"id" : 53254, "n" : "PP_Cost_Collector", "d" : ""}
+{"id" : 53281, "n" : "AD_PrintFormat Manufacturing Order", "d" : ""}
+{"id" : 53282, "n" : "AD_PrintFormat Distribution Order", "d" : ""}
+{"id" : 53287, "n" : "PP_CostCollectorType Transaction Manufacturing Management", "d" : ""}
+{"id" : 53289, "n" : "C_DocType MFG Cost Collector", "d" : ""}
+{"id" : 53319, "n" : "AD_Workflow_Manufacturing", "d" : "Manufacturing Workflows"}
+{"id" : 53320, "n" : "S_Resource_Manufacturing", "d" : "Manufacturing Resources"}
+{"id" : 1000000, "n" : "PP_MFGChargeMethod", "d" : ""}

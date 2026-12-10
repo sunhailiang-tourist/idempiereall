@@ -1,0 +1,16 @@
+{"id" : 50000, "n" : "Manufacturing Management Setup", "d" : "Setup Manufacturing Management"}
+{"id" : 50001, "n" : "Manufacturing Workflow Setup", "d" : "Setup Manufacturing Workflow"}
+{"id" : 50002, "n" : "Bill of Material & Formula Setup", "d" : "Setup Bill of Material & Formula"}
+{"id" : 50003, "n" : "Planning Management Setup", "d" : "Setup Planning Management"}
+{"id" : 50004, "n" : "Material Requirement Planning Setup", "d" : "MRP is a set of techniques which uses Bills of Material, Inventory Data, and the Master Production Schedule to calculate requirements for materials."}
+{"id" : 50005, "n" : "Capacity Requirement Planning Setup", "d" : "The process of Capacity Plan Calculation allows us to know the available time in each manufacturing resource, as well as the required time to satisfy the Master Production Schedule."}
+{"id" : 50006, "n" : "Distribution Resource Planning Setup", "d" : "is a method used in business administration for planning orders within a supply chain. DRP enables the user to set certain inventory control parameters (like a safety stock) and calculate the time-phased inventory requirements."}
+{"id" : 50007, "n" : "Discrete Manufacturing Setup", "d" : "Once the production planning process is completed, the production control process let us to check the execution activities in order to be sure we can reach the material plan."}
+{"id" : 50008, "n" : "Process_Manufacturing_Order", "d" : "(Standard Process Manufacturing Order)"}
+{"id" : 50009, "n" : "Process_CostCollector", "d" : "(Standard Process Manufacturing Cost Collector)"}
+{"id" : 50010, "n" : "Distribution Management Setup", "d" : "Setup Distribution Management"}
+{"id" : 50011, "n" : "Process_Distribution_Order", "d" : "(Standard Process Distribution Order)"}
+{"id" : 50015, "n" : "Patio Chair", "d" : "Routing for Assembly the Patio Chair"}
+{"id" : 50016, "n" : "Lawn Fertilizer", "d" : ""}
+{"id" : 50017, "n" : "Fertilizer Packing Process", "d" : "Production Line to Packing the Fertilizer Bag 50 and 70 kg "}
+{"id" : 50018, "n" : "Patio Furniture Set", "d" : ""}

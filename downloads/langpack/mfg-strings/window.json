@@ -1,0 +1,18 @@
+{"id" : 53004, "n" : "Manufacturing Resource", "d" : "Manufacturing Resource"}
+{"id" : 53005, "n" : "Manufacturing Workflows", "d" : "Maintain Manufacturing Workflows (Routing)"}
+{"id" : 53006, "n" : "Bill of Materials & Formula ", "d" : "Maintain Product Bill of Materials & Formula "}
+{"id" : 53007, "n" : "Product Planning Data", "d" : "Maintain Product Planning Data"}
+{"id" : 53008, "n" : "MRP Notice", "d" : "View MRP Notices"}
+{"id" : 53009, "n" : "Manufacturing Order", "d" : "Maintain Manufacturing Order"}
+{"id" : 53010, "n" : "Spare parts", "d" : "Spare parts"}
+{"id" : 53011, "n" : "Activity Control Report", "d" : "Activity Control"}
+{"id" : 53012, "n" : "Distribution Order", "d" : "Distribution Order allow create Order inter warehouse to supply a demand "}
+{"id" : 53013, "n" : "Quality Specifications", "d" : "Maintain Quality Specifications"}
+{"id" : 53014, "n" : "Cost Collector", "d" : "The cost collector is a repository of all the MO transactions."}
+{"id" : 53018, "n" : "Distribution Network", "d" : "Distribution Network define the supply relationships"}
+{"id" : 53064, "n" : "View MRP Records", "d" : ""}
+{"id" : 53085, "n" : "MRP Notice (all)", "d" : "View all MRP Notices"}
+{"id" : 53109, "n" : "Import Product Planning", "d" : ""}
+{"id" : 53121, "n" : "Import Inventory Move", "d" : "This window allow import Inventory Move transaction"}
+{"id" : 1000000, "n" : "MRP", "d" : ""}
+{"id" : 1000001, "n" : "Manufacturing Task Queue", "d" : ""}

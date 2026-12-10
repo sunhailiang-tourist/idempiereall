@@ -1,0 +1,84 @@
+{"id" : 194, "n" : "Order Transactions", "d" : "Order Transactions"}
+{"id" : 53014, "n" : "Manufacturing Management", "d" : "Manufacturing"}
+{"id" : 53015, "n" : "Manufacturing Management Setup", "d" : "Setup Manufacturing Management"}
+{"id" : 53016, "n" : "Engineering Management", "d" : "Engineering management involves the overall management of organizations with an orientation to manufacturing, engineering, technology or production."}
+{"id" : 53017, "n" : "Resource Manufacturing", "d" : "Resource Manufacturing"}
+{"id" : 53018, "n" : "Manufacturing Resource", "d" : "Manufacturing Resource"}
+{"id" : 53019, "n" : "Manufacturing Workflow", "d" : ""}
+{"id" : 53020, "n" : "Manufacturing Workflows", "d" : "Maintain Manufacturing Workflows (Routing)"}
+{"id" : 53021, "n" : "Manufacturing Workflow Setup", "d" : "Setup Manufacturing Workflow"}
+{"id" : 53022, "n" : "Bill of Material & Formulas", "d" : "Bill of Material & Formulas"}
+{"id" : 53023, "n" : "Bill of Material & Formula Setup", "d" : "Setup Bill of Material & Formula"}
+{"id" : 53024, "n" : "Bill of Materials & Formula ", "d" : "Maintain Product Bill of Materials & Formula "}
+{"id" : 53026, "n" : "Multi Level BOM & Formula Detail", "d" : "Shows in two different panels the parent-component relationship for the product entered in the Product field."}
+{"id" : 53027, "n" : "Mutiple Components Change", "d" : "This option allows the change of any component into BOM or Formula"}
+{"id" : 53028, "n" : "Product Configuration BOM", "d" : "This form let create a product configure with multy level using options and variants"}
+{"id" : 53029, "n" : "Planning Management", "d" : "Using Planning Management you answer the question: When and How Many products we must get?"}
+{"id" : 53030, "n" : "Planning Management Setup", "d" : "Setup Planning Management"}
+{"id" : 53031, "n" : "Product Planning", "d" : "Product Planning"}
+{"id" : 53032, "n" : "Product Planning Data", "d" : "Maintain Product Planning Data"}
+{"id" : 53033, "n" : "Create Product Planning", "d" : "This process will create the data plannig register for every product"}
+{"id" : 53034, "n" : "MRP", "d" : "Materials Requirements Planning"}
+{"id" : 53035, "n" : "Material Requirement Planning Setup", "d" : "MRP is a set of techniques which uses Bills of Material, Inventory Data, and the Master Production Schedule to calculate requirements for materials."}
+{"id" : 53036, "n" : "Calculate Low Level", "d" : "This process calculate and register the lowest level of a product inside any BOM. It is used in the MRP calculations and should be executed when you enter a new BOM."}
+{"id" : 53037, "n" : "Create Record MRP", "d" : "This process recreate the demand, approved and open orders for a product."}
+{"id" : 53038, "n" : "Calculate Material Plan", "d" : "This process calcualte the demand, approved and open orders for a product."}
+{"id" : 53039, "n" : "MRP Info (Swing)", "d" : "Show the detail of MRP calculation"}
+{"id" : 53040, "n" : "MRP Notice", "d" : "View MRP Notices"}
+{"id" : 53041, "n" : "MRP Details", "d" : "Show the detail of MRP calculation"}
+{"id" : 53042, "n" : "Planned Order Approval ", "d" : "A planned manufacturing order is a manufacturing order suggested by the MRP process and contains its quantity and its release and promise dates."}
+{"id" : 53043, "n" : "CRP", "d" : "Capacity Requirements Planning"}
+{"id" : 53044, "n" : "CRP Info", "d" : "It shows graphically of the required and available time for each manufacturing resource."}
+{"id" : 53045, "n" : "Calculate Capacity Plan", "d" : "Calculate Capacity Plan"}
+{"id" : 53046, "n" : "Resource Load View", "d" : "It shows graphically of the required and available time for each manufacturing resource."}
+{"id" : 53047, "n" : "Capacity Requirement Planning Setup", "d" : "The process of Capacity Plan Calculation allows us to know the available time in each manufacturing resource, as well as the required time to satisfy the Master Production Schedule."}
+{"id" : 53048, "n" : "DRP", "d" : "Distribution Resource Planning"}
+{"id" : 53049, "n" : "Calculate Distribution Plan", "d" : "Distribution Resource Planning (DRP) is a method used in business administration for planning orders within a supply chain. "}
+{"id" : 53050, "n" : "Distribution Resource Planning Setup", "d" : "is a method used in business administration for planning orders within a supply chain. DRP enables the user to set certain inventory control parameters (like a safety stock) and calculate the time-phased inventory requirements."}
+{"id" : 53051, "n" : "DRP Details", "d" : "Show the detail of DRP calculation"}
+{"id" : 53052, "n" : "Production Management", "d" : "Production Management"}
+{"id" : 53053, "n" : "Discreet Manufacturing", "d" : ""}
+{"id" : 53054, "n" : "Discrete Manufacturing Setup", "d" : "Once the production planning process is completed, the production control process let us to check the execution activities in order to be sure we can reach the material plan."}
+{"id" : 53056, "n" : "Manufacturing Orders Review  ", "d" : "It is a report of every Manufacturing Orders filtering according with the characteristics the user is interested to select."}
+{"id" : 53057, "n" : "Component Check", "d" : "Show if  components are available in the warehouse to Manufacturing Order"}
+{"id" : 53058, "n" : "Print & Release Order", "d" : "Once the planned orders of manufacture generated by MRP, have been aprobed, has been reached the date of liberation and has been verified that the required components are in existence, the orders are emitted to the plant for its manufacture."}
+{"id" : 53059, "n" : "Order Receipt & Issue", "d" : "Order Receipt & Issue"}
+{"id" : 53060, "n" : "Inventory in Process", "d" : "This report show the inventory in process"}
+{"id" : 53061, "n" : "Management Maintenance", "d" : "Management Maintenance"}
+{"id" : 53062, "n" : "Spare parts", "d" : "Spare parts"}
+{"id" : 53063, "n" : "Activity Control", "d" : "Activity Control"}
+{"id" : 53064, "n" : "Activity Control Report", "d" : "Activity Control"}
+{"id" : 53065, "n" : "Shop Floor Transaction Details", "d" : "Show the Shop Floor Transaction Details"}
+{"id" : 53066, "n" : "Distribution Management", "d" : "Distribution Resource Planning (DRP) is a method used in business administration for planning orders within a supply chain. "}
+{"id" : 53067, "n" : "Distribution Management Setup", "d" : "Setup Distribution Management"}
+{"id" : 53068, "n" : "Distribution Order", "d" : "Distribution Order allow create Order inter warehouse to supply a demand "}
+{"id" : 53069, "n" : "Generate Movement Manual", "d" : "Generate Movement to a Order Distribution"}
+{"id" : 53070, "n" : "Generate Movement", "d" : "Generate and print Movement from open Distribution Orders"}
+{"id" : 53071, "n" : "Quality Management", "d" : "Quality Management"}
+{"id" : 53072, "n" : "Quality Specifications", "d" : "Maintain Quality Specifications"}
+{"id" : 53073, "n" : "Print Test Results", "d" : "Process allow print the result of Quality Order"}
+{"id" : 53074, "n" : "Standard Costing Management", "d" : "Standard Costing Management"}
+{"id" : 53075, "n" : "Create Doc Type to Manufacturing", "d" : "Let create the document type to manufacturing"}
+{"id" : 53076, "n" : "Create Element", "d" : "Let create every cost elements defined for a Organization, Accounting Schema, Warehouse, Resource, Cost Type ,Product and Product Attribute Set Instance ."}
+{"id" : 53077, "n" : "Product Costing", "d" : "To watch the cost elements for every set of Product, Organization, Accounting Schema, Warehouse, Resource and Cost Type"}
+{"id" : 53078, "n" : "Copy Price to Standard Cost", "d" : "This process allow copy a Price from Price list Version to Element Cost"}
+{"id" : 53079, "n" : "Workflow Cost Roll-Up", "d" : "This Process allow integrate Labor and Overhead Cost to a Manufacturing Workflow "}
+{"id" : 53080, "n" : "Cost Workflow & Process Details", "d" : "This report show every cost element to a BOM or Formula "}
+{"id" : 53081, "n" : "Bill of Material & Formula Cost Roll-UP", "d" : "This Process allow integrate Bill of Material & Formula Cost"}
+{"id" : 53088, "n" : "Distribution Network", "d" : "Distribution Network define the supply relationships"}
+{"id" : 53128, "n" : "Manufacturing Workflow Editor", "d" : "Edit Manufacturing Workflows"}
+{"id" : 53129, "n" : "Bill of Materials & Formula ", "d" : "Maintain Product Bill of Materials & Formula "}
+{"id" : 53180, "n" : "Forecast Management", "d" : ""}
+{"id" : 53181, "n" : "Forecast Report by Period", "d" : "Forecast Report by Period"}
+{"id" : 53182, "n" : "Calculate Forecast", "d" : "Calculate Forecast"}
+{"id" : 53183, "n" : "Forecast Report", "d" : "Forecast Report"}
+{"id" : 53184, "n" : "Distribution Run Orders", "d" : "Create Distribution Run Orders based on Distribution List or The Quantity Demand the Distribution Order and redistribute the quantity into Distribution Plan line items"}
+{"id" : 53185, "n" : "Distribution Order Detail", "d" : "Distribution Order Detail Report"}
+{"id" : 53188, "n" : "Material Receipt Distribution Order", "d" : "Material Receipt Distribution Order"}
+{"id" : 53198, "n" : "Cost BOM Multi Level Review", "d" : "This report show every cost element to a Multi Level BOM or Formula "}
+{"id" : 53199, "n" : "Frozen/UnFrozen Cost", "d" : "Frozen or UnFrozen Cost"}
+{"id" : 53224, "n" : "MRP Notice (all)", "d" : "View all MRP Notices"}
+{"id" : 53257, "n" : "View MRP Records", "d" : ""}
+{"id" : 1000000, "n" : "MRP Info (ZK)", "d" : ""}
+{"id" : 1000001, "n" : "MRP Window", "d" : ""}
+{"id" : 1000002, "n" : "Manufacturing Task Queue", "d" : ""}
